@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/media/banner.png" alt="NYC Taxi Spark Analysis: trips per day grew by 17.2% from January to March 2024 to January to March 2025, with the change shown by hour and weekday" width="820"></p>
+
 # NYC Taxi Spark Analysis
 
 Laboratory project for the *Handling Large Data Sets* course (Project 2, Apache Spark). We use PySpark, the DataFrame API, Spark SQL and Spark MLlib to study about 20 million NYC yellow taxi trips from January to March 2024 and January to March 2025. We also measure how much three common Spark optimizations change the run time. All work ran on Spark 4.2.0 in local mode on our own laptops.
@@ -28,15 +30,15 @@ In short: taxi trips per day grew by 17.2% from the first quarter of 2024 to the
 ## Reports
 All three reports are written.
 
-| Report | Topic | PDF | Sources |
-|---|---|---|---|
-| Report 1 | Spark environment and data preparation | [reports/pdf/report1.pdf](reports/pdf/report1.pdf) | [reports/report1/](reports/report1/) |
-| Report 2 | Queries and optimizations | [reports/pdf/report2.pdf](reports/pdf/report2.pdf) | [reports/report2/](reports/report2/) |
-| Report 3 | Visualization, dashboard and summary | [reports/pdf/report3.pdf](reports/pdf/report3.pdf) | [reports/report3/](reports/report3/) |
+| Report | Topic | PDF |
+|---|---|---|
+| Report 1 | Spark environment and data preparation | [reports/pdf/report1.pdf](reports/pdf/report1.pdf) |
+| Report 2 | Queries and optimizations | [reports/pdf/report2.pdf](reports/pdf/report2.pdf) |
+| Report 3 | Visualization, dashboard and summary | [reports/pdf/report3.pdf](reports/pdf/report3.pdf) |
 
-Each of us wrote our own sections in Markdown (`alican-sections.md` and `berke-sections.md` in each report folder). The `build_report.py` script of each report joins the two files, and Microsoft Word saves the result as a Word file and a PDF. The public PDF copies in `reports/pdf/` leave out our student numbers.
+The public PDF copies leave out our student numbers.
 
-This README sums up the reports. For the full reasoning behind a number, the report sections are the better place to read.
+This README sums up the reports. For the full reasoning behind a number, the reports are the better place to read.
 
 ## Research question
 **How do demand, prices and tipping of NYC yellow taxi trips change by time and place in the first quarter of 2025 compared with the first quarter of 2024, and how much of this traffic is affected by the new Manhattan congestion relief zone charge?**
@@ -272,14 +274,13 @@ python scripts/query_zone_groups.py      # MLlib zone groups (reads the partitio
 python scripts/run_benchmarks.py --machine <label> [--case O1] [--repeats 5]
 python scripts/export_charts.py          # charts as PNG for Report 3
 streamlit run dashboard/app.py           # the dashboard
-python reports/report3/build_report.py   # Report 3 as Word and PDF (needs Microsoft Word)
 python -m unittest discover -s tests -t .
 ```
 
 The dashboard and `export_charts.py` only need the CSV files that are already in `results/`, so they work without downloading the data.
 
 ## Tests
-There are 174 tests in 22 files in `tests/`. Run them from the repository root:
+There are 158 tests in 19 files in `tests/`. Run them from the repository root:
 
 ```
 python -m unittest discover -s tests -t .
@@ -294,7 +295,7 @@ docs/        plan, analysis plan, data dictionary, environment guide, contributi
 src/hlds/    Spark session, loading, cleaning, queries, optimizations, timing
 scripts/     download, query, benchmark and profiling scripts
 results/     aggregated query outputs, timings and saved query plans
-reports/     report sources, build scripts and screenshots
+reports/     report sections and screenshots
 reports/pdf/ the three finished reports as PDF
 tests/       unit tests, most of them on a small local Spark session
 data/        local data files (not tracked)
@@ -303,7 +304,7 @@ data/        local data files (not tracked)
 ## Team and contributions
 | Member | Branch | Main work |
 |---|---|---|
-| Alican Kaya | `alican` | Repository, plan and work rules; dataset and download script; shared helpers for the Spark session, paths and timing; cleaning of missing values and types; Q1, Q2 and the borough and payment grouping; the measuring script and O1; the Q1, Q2 and performance charts; the report build scripts; chart interpretation, limitations and conclusions |
+| Alican Kaya | `alican` | Repository, plan and work rules; dataset and download script; shared helpers for the Spark session, paths and timing; cleaning of missing values and types; Q1, Q2 and the borough and payment grouping; the measuring script and O1; the Q1, Q2 and performance charts; chart interpretation, limitations and conclusions |
 | Berke Arda Türk | `berke` | Environment guide and pinned packages; loading the data and documenting the schema; invalid and duplicate rows; descriptive statistics; Q3 and Q4; O2 and O3; the choice of Streamlit and Plotly; the Q3 and Q4 charts and the final dashboard with the key findings tab; the MLlib extension |
 
 Each of us worked on our own branch, and finished tasks went to `main` through pull requests. The work rules are in [CONTRIBUTING.md](CONTRIBUTING.md), the task list with owners is in [docs/PLAN.md](docs/PLAN.md), and who did what for each report, file by file, is in [docs/contributions.md](docs/contributions.md).
