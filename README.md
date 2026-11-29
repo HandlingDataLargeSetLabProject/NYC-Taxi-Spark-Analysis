@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/media/banner.png" alt="NYC Taxi Spark Analysis: trips per day grew by 17.2% from January to March 2024 to January to March 2025, with the change shown by hour and weekday" width="820"></p>
+
 # NYC Taxi Spark Analysis
 
 Laboratory project for the *Handling Large Data Sets* course (Project 2, Apache Spark). We use PySpark, the DataFrame API, Spark SQL and Spark MLlib to study about 20 million NYC yellow taxi trips from January to March 2024 and January to March 2025. We also measure how much three common Spark optimizations change the run time. All work ran on Spark 4.2.0 in local mode on our own laptops.
@@ -28,15 +30,15 @@ In short: taxi trips per day grew by 17.2% from the first quarter of 2024 to the
 ## Reports
 All three reports are written.
 
-| Report | Topic | PDF | Sources |
-|---|---|---|---|
-| Report 1 | Spark environment and data preparation | [reports/pdf/report1.pdf](reports/pdf/report1.pdf) | [reports/report1/](reports/report1/) |
-| Report 2 | Queries and optimizations | [reports/pdf/report2.pdf](reports/pdf/report2.pdf) | [reports/report2/](reports/report2/) |
-| Report 3 | Visualization, dashboard and summary | [reports/pdf/report3.pdf](reports/pdf/report3.pdf) | [reports/report3/](reports/report3/) |
+| Report | Topic | PDF |
+|---|---|---|
+| Report 1 | Spark environment and data preparation | [reports/pdf/report1.pdf](reports/pdf/report1.pdf) |
+| Report 2 | Queries and optimizations | [reports/pdf/report2.pdf](reports/pdf/report2.pdf) |
+| Report 3 | Visualization, dashboard and summary | [reports/pdf/report3.pdf](reports/pdf/report3.pdf) |
 
-Each of us wrote our own sections (`alican-sections.md` and `berke-sections.md` in each report folder). The public PDF copies in `reports/pdf/` leave out our student numbers.
+The public PDF copies leave out our student numbers.
 
-This README sums up the reports. For the full reasoning behind a number, the report sections are the better place to read.
+This README sums up the reports. For the full reasoning behind a number, the reports are the better place to read.
 
 ## Research question
 **How do demand, prices and tipping of NYC yellow taxi trips change by time and place in the first quarter of 2025 compared with the first quarter of 2024, and how much of this traffic is affected by the new Manhattan congestion relief zone charge?**
