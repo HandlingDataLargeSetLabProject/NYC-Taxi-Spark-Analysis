@@ -8,11 +8,15 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
-# Report output built by the build_report.py script of each report
+# Local report tools and their output, not part of the project
 reports/report1/build/
 reports/report2/build/
 reports/report3/build/
-# Student numbers for the report covers, kept out of the public repository
+reports/report*/build_report.py
+reports/report1/to_word.ps1
+tests/test_report1_students.py
+tests/test_report2_build.py
+tests/test_report3_build.py
 reports/student_numbers.json
 
 # Spark
